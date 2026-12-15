@@ -4,6 +4,12 @@ import { useState, useEffect } from "react";
 import { Moon, Sun } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTheme } from "next-themes";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 interface NavbarProps {
   sections: string[];
@@ -12,18 +18,7 @@ interface NavbarProps {
 export default function Navbar({ sections }: NavbarProps) {
   const [activeSection, setActiveSection] = useState("home");
   const [isOpen, setIsOpen] = useState(false);
-  const { resolvedTheme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false); // To avoid hydration error
-
-  const isDark = mounted && resolvedTheme === "dark";
-
-  const toggleTheme = () => setTheme(isDark ? "light" : "dark");
-
-  useEffect(() => {
-    const setMountedFunction = async () => setMounted(true)
-
-    setMountedFunction()
-  }, []);
+  const { theme, setTheme } = useTheme();
 
   useEffect(() => {
     const observerOptions: IntersectionObserverInit = {
@@ -85,7 +80,6 @@ export default function Navbar({ sections }: NavbarProps) {
           ))}
         </ul>
 
-<<<<<<< HEAD
         
         <DropdownMenu>
           <DropdownMenuTrigger className="cursor-pointer">
@@ -104,22 +98,6 @@ export default function Navbar({ sections }: NavbarProps) {
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
-=======
-
-        <button
-          type="button"
-          onClick={toggleTheme}
-          aria-label={isDark ? "Mudar para tema claro" : "Mudar para tema escuro"}
-          title={isDark ? "Mudar para tema claro" : "Mudar para tema escuro"}
-          className="relative inline-flex h-9 w-9 items-center justify-center rounded-md cursor-pointer text-primary hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        >
-          <Sun className="absolute h-[1.2rem] w-[1.2rem] scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
-          <Moon
-            aria-hidden="true"
-            className="absolute h-[1.2rem] w-[1.2rem] fill-primary scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0"
-          />
-        </button>
->>>>>>> 2baff21 (feat: removed dropdown and implemented a switch for more accessibility)
       </div>
 
       <AnimatePresence>
