@@ -14,7 +14,7 @@ export default function Home() {
         "Aplicativo de notas que permite aos usuários criarem suas notas, organizá-las, acessá-las de diferentes dispositivos e também criar flashcards.",
       tech: ["React Native", "Spring Boot", "Java", "PostgreSQL", "OpenAI"],
       status: "in-progress",
-      link: null,
+      link: "https://github.com/pedrohebm1/glancedash",
       detailedDescription: "Aplicativo multiplataforma de produtividade focado em organização e retenção de conhecimento. A interface móvel foi desenvolvida com React Native, utilizando bibliotecas feitas com javascript/typescript para que os usuários criem workspaces e organizem notas e pastas. A arquitetura de back-end foi construída em Java utilizando o ecossistema Spring Boot, responsável por gerenciar a lógica de negócios e a sincronização segura dos dados entre diferentes dispositivos, com todas as informações persistidas em um banco de dados relacional PostgreSQL. O diferencial do projeto é a integração com a API da OpenAI, que analisa o conteúdo das anotações do usuário para gerar flashcards inteligentes automaticamente, facilitando o estudo ativo."
     },
     {
