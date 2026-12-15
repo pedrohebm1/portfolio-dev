@@ -12,7 +12,7 @@ export default function Contact(props: Props) {
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(props.links.email);
     setCopied(true);
-    setTimeout(() => setCopied(false), 2000); // Reseta o texto após 2 segundos
+    setTimeout(() => setCopied(false), 2000);
   };
   return (
     <section
