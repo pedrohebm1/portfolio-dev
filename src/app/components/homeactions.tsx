@@ -1,9 +1,5 @@
 'use client'
 
-interface HomeActionsProps {
-  scrollToSection: (sectionId: string) => void;
-}
-
 export default function HomeActions() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
