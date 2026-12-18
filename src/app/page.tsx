@@ -59,6 +59,7 @@ export default function Home() {
   const links: Links = {
     github: "https://github.com/pedrohebm1",
     linkedin: "https://www.linkedin.com/in/pedrohe-oliveira/",
+    curriculum: "https://drive.google.com/file/d/1jXxpURNRiIwOkLKPRdZchwtBrkFy7s8D/view?usp=sharing",
     email: "phs.oliveirasi@gmail.com"
   };
 
@@ -75,7 +76,7 @@ export default function Home() {
             Pedro Henrique
           </h1>
           <h1 className="text-2xl md:text-3xl text-primary font-light mb-6">
-            Desenvolvedor Web / Desenvolvedor Fullstack
+            Desenvolvedor Fullstack
           </h1>
           <p className="text-xl text-primary mb-8 font-light">
             Construindo aplicações web modernas a partir de ideias.

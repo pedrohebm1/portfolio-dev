@@ -10,5 +10,6 @@ export type Project = {
 export type Links = {
   github: string,
   linkedin: string,
+  curriculum: string,
   email: "phs.oliveirasi@gmail.com"
 }
