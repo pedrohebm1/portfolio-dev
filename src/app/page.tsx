@@ -59,6 +59,7 @@ export default function Home() {
   const links: Links = {
     github: "https://github.com/pedrohebm1",
     linkedin: "https://www.linkedin.com/in/pedrohe-oliveira/",
+    curriculum: "https://drive.google.com/file/d/1jXxpURNRiIwOkLKPRdZchwtBrkFy7s8D/view?usp=sharing",
     email: "phs.oliveirasi@gmail.com"
   };
 
