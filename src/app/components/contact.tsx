@@ -72,7 +72,6 @@ export default function Contact(props: Props) {
               >
                 LinkedIn <ExternalLink className="w-3.5 h-3.5" />
               </a>
-              {/*  https://drive.google.com/file/d/1jXxpURNRiIwOkLKPRdZchwtBrkFy7s8D/view?usp=sharing*/}
               <a
                 href={props.links.curriculum}
                 target="_blank"
