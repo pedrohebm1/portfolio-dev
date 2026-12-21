@@ -72,14 +72,13 @@ export default function Contact(props: Props) {
               >
                 LinkedIn <ExternalLink className="w-3.5 h-3.5" />
               </a>
-              {/*  https://drive.google.com/file/d/1jXxpURNRiIwOkLKPRdZchwtBrkFy7s8D/view?usp=sharing*/}
               <a
                 href={props.links.curriculum}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-muted-foreground hover:text-primary text-sm font-medium transition-colors"
               >
-                Curriculum <ExternalLink className="w-3.5 h-3.5" />
+                Currículo <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>
