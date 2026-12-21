@@ -27,7 +27,7 @@ export default function Skills(props: Props) {
         </div>
 
         <p className="text-secondary-foreground text-sm mb-6 grow">
-          Construção de APIs RESTful com integrações com banco de dados, testes, autorização e autenticação.
+          Construção de APIs RESTful com integrações com banco de dados, autenticação autorização, e testes integrados.
         </p>
 
         <div className="flex flex-wrap gap-2">
