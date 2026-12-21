@@ -78,7 +78,7 @@ export default function Contact(props: Props) {
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-muted-foreground hover:text-primary text-sm font-medium transition-colors"
               >
-                Curriculum <ExternalLink className="w-3.5 h-3.5" />
+                Currículo <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>
